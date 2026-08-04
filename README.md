@@ -13,7 +13,7 @@
 - **Input Nilai** — Dinamis sesuai peminatan (IPA/IPS/Bahasa)
 - **Prediksi ML** — Ensemble 4 model (RF, GB, XGB, LGBM) untuk 10 rumpun fakultas
 - **250+ Jurusan** — Database lengkap dengan PTN/PTS rekomendasi
-- **AI Chatbot** — Konseling interaktif dengan Google Gemini 
+- **AI Chatbot** — Konseling interaktif dengan Google Gemini 2.5 Flash
 - **Visualisasi** — Radar chart & bar chart dengan Plotly
 
 ---
